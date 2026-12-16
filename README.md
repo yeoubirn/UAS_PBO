@@ -1,6 +1,7 @@
 # Sistem Reservasi Hotel dan Layanan Tambahan
 
 Proyek Ujian Akhir Semester (UAS) mata kuliah Pemrograman Berorientasi Objek (PBO) yang mengimplementasikan prinsip dasar OOP, relasi antar-kelas, koleksi objek, serta *design pattern* dalam bahasa pemrograman Java.
+Link YouTube: https://youtu.be/YPD_mN4OTDk
 
 ---
 
